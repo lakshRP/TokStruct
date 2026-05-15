@@ -1,0 +1,1 @@
+@{empty,lines,message}<#0='';#1=['a\r\nb';'tab\tend'];#2='Hello\nWorld\t\'quoted\'\\path'>

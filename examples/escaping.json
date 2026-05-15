@@ -1,0 +1,8 @@
+{
+  "message": "Hello\nWorld\t'quoted'\\path",
+  "empty": "",
+  "lines": [
+    "a\r\nb",
+    "tab\tend"
+  ]
+}

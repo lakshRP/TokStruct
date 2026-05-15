@@ -1,0 +1,12 @@
+{
+  "user": {
+    "id": 42,
+    "name": "Ada"
+  },
+  "scores": [
+    10,
+    12,
+    null
+  ],
+  "active": true
+}

@@ -1,0 +1,15 @@
+{
+  "events": [
+    "login",
+    "upload",
+    null
+  ],
+  "user": {
+    "flags": {
+      "admin": false,
+      "beta": true
+    },
+    "id": 7,
+    "name": "Lin"
+  }
+}

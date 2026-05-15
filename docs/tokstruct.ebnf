@@ -1,0 +1,26 @@
+document       = key_dictionary value ;
+key_dictionary = "@{" key_entry { "," key_entry } "}" ;
+key_entry      = bare_key | string ;
+
+value          = object | array | string | number | "t" | "f" | "n" ;
+object         = "<" [ member { ";" member } ] ">" ;
+member         = key_ref "=" value ;
+key_ref        = "#" uint ;
+array          = "[" [ value { ";" value } ] "]" ;
+
+bare_key       = key_start { key_char } ;
+key_start      = "A".."Z" | "a".."z" | "_" ;
+key_char       = key_start | "0".."9" | "-" ;
+
+string         = "'" { str_char | escape } "'" ;
+escape         = "\\" ("\\" | "'" | "n" | "r" | "t" | "u" hex hex hex hex) ;
+
+number         = ["-"] int [frac] [exp] ;
+int            = "0" | nonzero_digit {digit} ;
+frac           = "." digit {digit} ;
+exp            = ("e" | "E") ["+" | "-"] digit {digit} ;
+
+uint           = digit {digit} ;
+nonzero_digit  = "1".."9" ;
+digit          = "0".."9" ;
+hex            = digit | "a".."f" | "A".."F" ;

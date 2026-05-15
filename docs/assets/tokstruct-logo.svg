@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">TokStruct logo</title>
+  <desc id="desc">Bracketed structure glyph with connected nodes and TokStruct wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071329"/>
+      <stop offset="100%" stop-color="#123668"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="20%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="brace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="32" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="360" rx="32" fill="url(#glow)"/>
+  <rect x="22" y="22" width="1156" height="316" rx="24" fill="none" stroke="#334155" stroke-opacity="0.55"/>
+
+  <g stroke="#334155" stroke-opacity="0.32">
+    <line x1="300" y1="22" x2="300" y2="338"/>
+    <line x1="420" y1="22" x2="420" y2="338"/>
+    <line x1="540" y1="22" x2="540" y2="338"/>
+    <line x1="660" y1="22" x2="660" y2="338"/>
+    <line x1="780" y1="22" x2="780" y2="338"/>
+    <line x1="900" y1="22" x2="900" y2="338"/>
+    <line x1="22" y1="90" x2="1178" y2="90"/>
+    <line x1="22" y1="170" x2="1178" y2="170"/>
+    <line x1="22" y1="250" x2="1178" y2="250"/>
+  </g>
+
+  <g transform="translate(86,70)" filter="url(#soft-shadow)">
+    <path d="M74 18 H32 V206 H74" fill="none" stroke="url(#brace)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M214 18 H256 V206 H214" fill="none" stroke="url(#brace)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <line x1="86" y1="62" x2="202" y2="62" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/>
+    <line x1="86" y1="112" x2="202" y2="112" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/>
+    <line x1="86" y1="162" x2="202" y2="162" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/>
+
+    <circle cx="86" cy="62" r="11" fill="#22D3EE"/>
+    <circle cx="202" cy="62" r="11" fill="#34D399"/>
+    <circle cx="86" cy="112" r="11" fill="#22D3EE"/>
+    <circle cx="202" cy="112" r="11" fill="#34D399"/>
+    <circle cx="86" cy="162" r="11" fill="#22D3EE"/>
+    <circle cx="202" cy="162" r="11" fill="#34D399"/>
+  </g>
+
+  <g transform="translate(396,116)">
+    <text x="0" y="78" fill="#F8FAFC" font-family="Trebuchet MS, Verdana, Segoe UI, sans-serif" font-size="112" font-weight="700" letter-spacing="1.2">TokStruct</text>
+    <text x="3" y="126" fill="#BFDBFE" font-family="Verdana, Segoe UI, sans-serif" font-size="34" letter-spacing="0.8">Compact Structural JSON Encoding</text>
+  </g>
+</svg>
